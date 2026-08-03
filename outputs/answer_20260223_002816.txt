@@ -1,0 +1,7 @@
+Q: how did Adobe's net income perform in FY2025 vs FY2024?
+
+A: Adobe's net income in FY2025 was $7.13 billion on a GAAP basis and $8.94 billion on a non-GAAP basis. In comparison, the company's net income in FY2024 was $5.56 billion on a GAAP basis and $8.28 billion on a non-GAAP basis. This represents a year-over-year increase of 27.7% in GAAP net income and 7.9% in non-GAAP net income. The increase in net income is attributed to the company's strong revenue growth, with FY2025 revenue reaching $23.77 billion, an 11% year-over-year growth. 
+
+**Sources:**
+- ./data\ADBE Q4FY25 Earnings Release.pdf, Page 1 – FY2025 Financial Highlights
+- ./data\ADBE Q4FY24 Earnings Release.pdf, Page 1 – Fiscal Year 2024 Financial Highlights

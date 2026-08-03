@@ -1,0 +1,8 @@
+Q: What are the specific Annualized Recurring Revenue targets for 2026?
+
+A: Answer: 
+The specific Annualized Recurring Revenue (ARR) targets for 2026 are not explicitly stated in the provided documents. However, as of November 29, 2024, the total Digital Media ARR was approximately $17.33 billion, and as of November 28, 2025, the remaining performance obligations were $22.52 billion, indicating a 13% increase from the previous year. The documents do not provide a direct target for 2026, but they do show a growth trend in ARR and remaining performance obligations.
+
+Sources: 
+- ./data\adbe-10k-fy24-final.pdf, Page 40 – Total Digital Media ARR as of November 29, 2024
+- ./data\adbe-10k-fy25-final.pdf, Page 34 – Remaining performance obligations as of November 28, 2025

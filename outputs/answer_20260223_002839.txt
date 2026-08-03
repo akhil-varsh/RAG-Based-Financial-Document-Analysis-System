@@ -1,0 +1,7 @@
+Q: What is Adobe's FY2026 earnings per share guidance?
+
+A: Answer: Adobe's FY2026 earnings per share guidance is $17.90 to $18.10 on a GAAP basis and $23.30 to $23.50 on a non-GAAP basis. The company expects to deliver double-digit ARR growth in FY2026, with total revenue targets of $25.90 billion to $26.10 billion. The GAAP tax rate is expected to be around 20.5%, and the non-GAAP tax rate is expected to be around 18.0%. The diluted share count for FY2026 is expected to be approximately 403 million.
+
+Sources: 
+- ./data\ADBE Q4FY25 Earnings Release.pdf, Page 1 – FY2026 financial targets and guidance
+- ./data\ADBE Q4FY25 Earnings Release.pdf, Page 0 – CEO and CFO statements on FY2026 expectations

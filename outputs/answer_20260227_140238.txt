@@ -1,0 +1,9 @@
+Q: what is adobe?
+
+A: Adobe is a global technology company with a mission to change the world through personalized digital experiences, offering a range of products and services including Creative Cloud flagship applications such as Adobe Photoshop, Adobe Illustrator, and Adobe Premiere Pro. The company's products and services are used to imagine, create, manage, deliver, measure, optimize, and engage with content across surfaces and fuel digital experiences. Adobe's innovations have transformed how individuals, teams, businesses, enterprises, institutions, and governments engage and interact across all types of media. The company has a diverse user base, including consumers, communicators, creative professionals, developers, students, small and medium businesses, and enterprises. Adobe is also empowering creators by putting the power of artificial intelligence in their hands.
+
+**Sources:**
+- ./data\adbe-10k-fy25-final.pdf, Page 6 – Description of Adobe's cloud-based photo app and other products
+- ./data\adbe-10k-fy24-final.pdf, Page 2 – Overview of Adobe's business and mission
+- ./data\adbe-10k-fy24-final.pdf, Page 58 – Description of Adobe's operations and products
+- ./data\ADBE Q4FY25 Earnings Release.pdf, Page 2 – Overview of Adobe's mission and products

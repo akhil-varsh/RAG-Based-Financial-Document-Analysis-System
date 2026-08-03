@@ -1,0 +1,7 @@
+Q: who is ceo of adobe?
+
+A: Answer: The CEO of Adobe is Shantanu Narayen, who is 61 years old and has been serving as the Chief Executive Officer and Chair of the Board since December 2007. He joined Adobe in January 1998 as Vice President and General Manager of the engineering technology group. Mr. Narayen was promoted to President and Chief Operating Officer in January 2005. 
+
+Sources: 
+- ./data\adbe-10k-fy24-final.pdf, Page 19 – INFORMATION ABOUT OUR EXECUTIVE OFFICERS, including Shantanu Narayen's role and biography.
+- ./data\adbe-10k-fy24-final.pdf, Page 20 – further details about Mr. Narayen's promotions and roles within Adobe.

@@ -1,0 +1,8 @@
+Q: What risks did Adobe highlight in their most recent 10-K?
+
+A: Answer: Adobe highlighted various risks in their most recent 10-K, including complex sales cycles, changes in global laws and regulations, failure to protect intellectual property, litigation, and fluctuations in foreign currency exchange rates. The company also noted risks related to fluctuations in revenue recognition from subscription offerings, impairment charges, and catastrophic events. Additionally, Adobe mentioned risks associated with their existing and future debt obligations and fluctuations in their stock price. These risks are discussed in the "Risk Factors" section of their Annual Report on Form 10-K.
+
+Sources: 
+- adbe-10k-fy25-final.pdf, Page 2 – Overview of Adobe's business and risk factors
+- ADBE Q4FY25 Earnings Release.pdf, Page 2 – Discussion of risk factors and forward-looking statements
+- adbe-10k-fy24-final.pdf, Page 85 – Notes to consolidated financial statements and discussion of litigation risks

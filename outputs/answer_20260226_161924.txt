@@ -1,0 +1,7 @@
+Q: What is Adobe's revenue breakdown by segment for FY2024
+
+A: Adobe's revenue breakdown by segment for FY2024 is as follows: Digital Media segment revenue was $15.86 billion, representing 12 percent year-over-year growth as reported and in constant currency, and Document Cloud revenue was $3.18 billion, representing 18 percent year-over-year growth as reported and in constant currency. Additionally, Digital Experience revenue exceeded $5.3 billion in FY2024. The total revenue for FY2024 was $21.51 billion, which represents 11 percent year-over-year growth as reported and in constant currency. 
+
+**Sources:**
+- ./data\ADBE Q4FY24 Earnings Release.pdf, Page 1 – Fiscal Year 2024 Financial Highlights and Business Segment Highlights
+- ./data\ADBE Q4FY24 Earnings Release.pdf, Page 0 – Adobe Reports Record Q4 and Fiscal 2024 Revenue
