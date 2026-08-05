@@ -18,7 +18,7 @@ The project leverages a modern AI stack focused on high-speed inference, local e
 ### 🧠 Core Intelligence & Orchestration
 | Component | Technology | Role |
 |---|---|---|
-| **LLM** | [Groq API](https://groq.com/) | Real-time inference using models like `llama-3.3-70b-versatile`. |
+| **LLM** | [Groq API](https://groq.com/) | Real-time inference using models like `gpt-oss-120b`. |
 | **Framework** | [LangChain](https://www.langchain.com/) | Orchestrates the RAG pipeline, prompt templates, and LLM interactions. |
 
 
@@ -81,21 +81,21 @@ pip install -r requirements.txt
 5. Give it a name like `adobe-project` and click **Submit**
 6. Copy your key immediately — it starts with `gsk_...` and **will not be shown again**
 
-#### How to Enable `llama-3.3-70b-versatile` in Groq Console
+#### How to Enable `gpt-oss-120b` in Groq Console
 
 1. Log in to [console.groq.com](https://console.groq.com)
 2. Click **Settings** in the left sidebar
 3. Click **Limits**
 4. Scroll down to the **Allowed Models** section
 5. Click the model selection dropdown/search box
-6. Type `llama-3.3-70b-versatile` and select it from the list
+6. Type `gpt-oss-120b` and select it from the list
 7. It will appear as a tag/chip in the allowed models box
 8. Click **Save**
 
 
 ```env
 GROQ_API_KEY=your_groq_api_key_here
-MODEL_NAME=llama-3.3-70b-versatile
+MODEL_NAME=gpt-oss-120b
 EMBEDDING_MODEL=sentence-transformers/all-MiniLM-L6-v2
 TEMPERATURE=0
 TOP_K_RESULTS=10
